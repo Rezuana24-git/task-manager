@@ -166,6 +166,34 @@
                 <li><b>Other:</b> Activities that do not belong to the categories above.</li>
             </ol>
         </section>
+        <section id="search">
+            <h3>Task search and filter</h3>
+            <form id="searchForm">
+                <fieldset>
+                    <legend>Find tasks</legend>
+                    <label for="searchTask">Search by Task Name</label>
+                    <input type="search" id="searchTask" name="searchTask" placeholder="Enter task name">
+
+                    <label for="filterCategory">Category</label>
+                    <select name="filterCategory" id="filterCategory">
+                        <option value="">All Categories</option>
+                        <option value="personal">Personal</option>
+                        <option value="education">Education</option>
+                        <option value="work">Work</option>
+                        <option value="health">Health</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <label for="filterStatus">Status</label>
+                    <select name="filterStatus" id="filterStatus">
+                        <option value="">All Statuses</option>
+                        <option value="pending">Pending</option>
+                        <option value="inProgress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </fieldset>
+                <button type="submit" id="searchbtn">Search</button>
+            </form>
+        </section>
     </main>
 </body>
 </html>

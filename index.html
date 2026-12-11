@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+</head>
+<body>
+    <header>
+        <h1>TaskFlow</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#tasks">My Tasks</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+        <div class="profile">
+            <h2>User information</h2>
+        </div>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h3>Dashboard Overview</h3>
+            <ul>
+                <li id="totalTasks">Total Tasks: 15</li>
+                <li id="completedTasks">Completed Tasks: 7</li>
+                <li id="pendingTasks">Pending Tasks: 5</li>
+                <li id="overdueTasks">Overdue Tasks: 3</li>
+            </ul>
+        </section>
+        <form id="taskForm">
+            <fieldset>
+                <legend>Task creation</legend>
+
+                <label for="title">Task Title</label>
+                <input type="text" id="title" name="title">
+
+                <label for="description">Description</label>
+                <textarea id="description" name="description"></textarea>
+
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate" name="dueDate">
+
+                <label for="priority">Priority</label>
+                <select name="priority" id="priority">
+                    <option value="">--select--</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <label for="category">Category</label>
+                <select name="category" id="category">
+                    <option value="">--choose--</option>
+                    <option value="personal">Personal</option>
+                    <option value="education">Education</option>
+                    <option value="work">Work</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="status">Status</label>
+                <select name="status" id="status">
+                    <option value="">--select--</option>
+                    <option value="pending">Pending</option>
+                    <option value="inProgress">In Progress</option>
+                    <option value="completed">Completed</option>
+                </select>
+
+                <label for="taskReminder">Task Reminder</label>
+                <input type="checkbox" id="taskReminder" name="taskReminder">
+            </fieldset>
+
+    <button type="submit" id="submit">Submit Task</button>
+</form>
+    </main>
+</body>
+</html>

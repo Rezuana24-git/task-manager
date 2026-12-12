@@ -116,3 +116,48 @@ logo {
     font-weight: bold;
     color: var(--color-main);
 }
+#taskForm,#categories,#search {
+    background: var(--color-surface);
+    padding: var(--space-md);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+fieldset {
+    border: 1px solid #cccccc;
+    border-radius: var(--radius);
+    padding: var(--space-md);
+}
+legend {
+    padding: 0 var(--space-sm);
+    font-weight: bold;
+    color: var(--color-main);
+}
+#taskForm fieldset {
+    display: grid;
+    gap: var(--space-sm);
+}
+label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+input[type="text"],input[type="date"],input[type="search"],
+select,textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #aaaaaa;
+    border-radius: var(--radius-sm);
+    background: white;
+    transition: border-color var(--transition);
+}
+textarea {
+    min-height: 5rem;
+}
+input:focus,select:focus,textarea:focus {
+    outline: none;
+    border-color: var(--color-main);
+    box-shadow: 0 0 0 3px rgba(148, 45, 45, 0.25);
+}
+input[type="checkbox"] {
+    width: 1.1rem;
+    height: 1.1rem;
+}

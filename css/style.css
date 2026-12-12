@@ -293,3 +293,48 @@ footer {
 footer a {
     color: white;
 }
+
+@media (min-width: 768px) {
+    #dashboard ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #taskForm fieldset {
+        grid-template-columns: 9rem 1fr;
+        align-items: center;
+    }
+    #taskForm button {
+        width: auto;
+    }
+    #searchForm {
+        flex-direction: row;
+        align-items: center;
+    }
+    #search fieldset {
+        flex: 1;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    #search input,#search select {
+        width: auto;
+    }
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+@media (min-width: 1200px) {
+    main {
+        grid-template-columns: 2fr 3fr;
+    }
+    #dashboard,#categories,#search {
+        grid-column: 1 / -1;
+    }
+    #dashboard ul {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    #taskForm {
+        align-self: start;
+    }
+}

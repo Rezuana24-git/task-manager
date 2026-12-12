@@ -281,3 +281,15 @@ tr.done td:first-child {
     flex-direction: column;
     gap: var(--space-sm);
 }
+footer {
+    background: var(--color-text);
+    color: white;
+    padding: var(--space-lg) var(--space-md);
+    display: flex;
+    flex-direction: column;      
+    gap: var(--space-sm);
+    text-align: center;
+}
+footer a {
+    color: white;
+}

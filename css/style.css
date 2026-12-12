@@ -271,3 +271,13 @@ tr.done td:first-child {
 #categories li:nth-child(3) { border-top-color: var(--priority-medium); }
 #categories li:nth-child(4) { border-top-color: var(--status-completed); }
 #categories li:nth-child(5) { border-top-color: var(--color-text-muted); }
+#searchForm {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+#search fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}

@@ -3,3 +3,24 @@
     margin: 0;
     padding: 0;
 }
+:root{
+    --color-main: rgb(148, 45, 45);
+    --color-m-dark: rgb(105, 28, 28);
+    --color-bg: rgb(241, 239, 239);
+    --color-surface: white;
+    --color-text: #2e3440;
+    --color-text-muted: #667799;
+    --priority-low: #2f7d4f;
+    --priority-medium: #b7791f;
+    --priority-high: #b83232;
+    --status-pending: #667799;
+    --status-progress: #2168b5;
+    --status-completed: #266842;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --radius: 8px;
+    --radius-sm: 4px;
+    --shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    --transition: 0.2s ease;
+}

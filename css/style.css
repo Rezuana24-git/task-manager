@@ -177,4 +177,77 @@ button:hover,button:focus {
     width: 100%;
     margin-top: var(--space-md);
 }
+table {
+    display: block;
+}
+thead {
+    display: none;
+}
+tbody {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: var(--space-md);
+}
+tr {
+    background: var(--color-surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: var(--space-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+td {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+td:nth-child(1) {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--color-main);
+}
+td::before {
+    min-width: 6rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--color-text-muted);
+}
+td:nth-child(2)::before { content: "Description"; }
+td:nth-child(3)::before { content: "Due date"; }
+td:nth-child(4)::before { content: "Priority"; }
+td:nth-child(5)::before { content: "Category"; }
+td:nth-child(6)::before { content: "Status"; }
+td:nth-child(8)::before { content: "Done"; }
 
+.badge {
+    padding: 0.1rem 0.6rem;
+    border-radius: 999px;
+    color: white;
+    font-size: 0.85rem;
+}
+.priority-low { background: var(--priority-low); }
+.priority-medium { background: var(--priority-medium); }
+.priority-high { background: var(--priority-high); }
+
+.status-pending { background: var(--status-pending); }
+.status-progress { background: var(--status-progress); }
+.status-completed { background: var(--status-completed); }
+td button:first-of-type {
+    background: white;
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-text-muted);
+}
+
+td button:first-of-type:hover,
+td button:first-of-type:focus {
+    background: var(--color-bg);
+}
+tr.done {
+    background: #e3ebe5;
+    opacity: 0.75;
+}
+
+tr.done td:first-child {
+    text-decoration: line-through;
+}
